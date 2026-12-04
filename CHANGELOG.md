@@ -5,6 +5,15 @@ All notable changes to Copilot Budget will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.17] - 2026-12-04
+
+Rate card refreshed from `github/docs` upstream (2 repriced; 34 → 34 priced models). Released automatically by `rate-card-sync.yml`.
+
+### Changed
+
+- **Rate card refreshed** — `data/models-and-pricing.yml` re-mirrored from upstream.
+  - Repriced: Gemini 4 Argon `$2.00 / $0.10 / $10.00` → `$4.00 / $0.20 / $20.00`; Gemini 4 Carbon `$2.00 / $0.10 / $10.00` → `$4.00 / $0.20 / $20.00` (input / cached input / output per 1M tokens, USD).
+
 ## [2.1.16] - 2026-12-02
 
 Rate card refreshed from `github/docs` upstream (1 retired; 35 → 34 priced models). Released automatically by `rate-card-sync.yml`.
