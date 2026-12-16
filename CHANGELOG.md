@@ -5,6 +5,16 @@ All notable changes to Copilot Budget will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.18] - 2026-12-16
+
+Rate card refreshed from `github/docs` upstream (2 newly priced, 4 retired; 34 → 32 priced models). Released automatically by `rate-card-sync.yml`.
+
+### Changed
+
+- **Rate card refreshed** — `data/models-and-pricing.yml` re-mirrored from upstream.
+  - Added: GPT-6.3 Astra, Kimi K3.1 Pro.
+  - **Retired upstream: Claude Fable 5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6.** GitHub dropped these from the published pricing table, so they now resolve to zero cost rather than a stale rate. Tokens are still counted; only costing is skipped.
+
 ## [2.1.17] - 2026-12-04
 
 Rate card refreshed from `github/docs` upstream (2 repriced; 34 → 34 priced models). Released automatically by `rate-card-sync.yml`.
